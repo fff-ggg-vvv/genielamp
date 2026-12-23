@@ -3,7 +3,7 @@
 //   node scripts/tune.mjs [games] [positions seen per move] [square|hex|tri|rhomb] [seed] > weights.json
 import { VARIANTS, applyMove, isOver, legalMoves, newGame, score } from '../game/src/engine.js';
 import { DEFAULT_WEIGHTS, FEATURES, createEngine } from '../genielamp.js';
-import { seeded } from '../game/scripts/tune/play.mjs';
+import { seeded } from './seeded.mjs';
 
 const [games = 400, nodes = 3000, board = 'square', seed = 77] = process.argv.slice(2);
 const v = VARIANTS[board];

@@ -1,2 +1,7 @@
 game/
+bin/
+net/
 .DS_Store
+__pycache__/
+*.so
+*.dylib

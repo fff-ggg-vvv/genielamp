@@ -3,7 +3,7 @@
 // solved by plain brute force and compared with the engine's answers.
 import { VARIANTS, applyMove, isOver, legalMoves, newGame, score, winner } from '../game/src/engine.js';
 import { createEngine } from '../genielamp.js';
-import { seeded } from '../game/scripts/tune/play.mjs';
+import { seeded } from './seeded.mjs';
 
 const games = Number(process.argv[2] ?? 60);
 const leadOf = (s) => { const t = score(s); return t[s.turn].total - t[1 - s.turn].total; };

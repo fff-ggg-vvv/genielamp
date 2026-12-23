@@ -1,12 +1,12 @@
 {
     "name": "genielamp",
-    "version": "2.0.0",
-    "description": "A search engine for the board game Battle of Castles",
+    "version": "3.0.0",
+    "description": "Two engines with a neural network for the board game Battle of Castles",
     "type": "module",
     "main": "genielamp.js",
     "scripts": {
         "game": "git clone --depth 1 https://github.com/DenysPiven/Battle-of-Castles-Board-Game.git game",
         "check": "node scripts/check.mjs",
-        "league": "node scripts/league.mjs table"
+        "league": "node scripts/league3.mjs table"
     }
 }
